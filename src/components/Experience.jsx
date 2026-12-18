@@ -23,9 +23,9 @@ const JOURNEY_THEMES = [
   },
   {
     icon: Award,
-    title: 'More Than 25 Years of Service',
+    title: 'More Than 33 Years of Service',
     description:
-      'Standing by the community for over 25 years on Kurnool Road with steady values of care and accessibility.',
+      'Standing by the community for over 33 years on Kurnool Road with steady values of care and accessibility.',
   },
   {
     icon: HeartPulse,
@@ -39,11 +39,11 @@ function AnimatedExperienceCounter() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.5 });
   const prefersReducedMotion = useReducedMotion();
-  const [count, setCount] = useState(prefersReducedMotion ? 25 : 0);
+  const [count, setCount] = useState(prefersReducedMotion ? 33 : 0);
 
   useEffect(() => {
     if (prefersReducedMotion) {
-      setCount(25);
+      setCount(33);
       return;
     }
     if (!isInView) return;
@@ -55,7 +55,7 @@ function AnimatedExperienceCounter() {
     const tick = (now) => {
       const progress = Math.min((now - start) / durationMs, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(Math.round(eased * 25));
+      setCount(Math.round(eased * 33));
       if (progress < 1) {
         frameId = requestAnimationFrame(tick);
       }
@@ -71,7 +71,7 @@ function AnimatedExperienceCounter() {
       className="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 sm:p-8 text-center lg:text-left"
     >
       <p className="text-xs font-semibold uppercase tracking-widest text-emerald-200 mb-2">
-        Serving Ongole for Over 25 Years
+        Serving Ongole for Over 33 Years
       </p>
       <div className="flex items-baseline justify-center lg:justify-start gap-2">
         <span className="font-heading text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white tabular-nums">
@@ -82,7 +82,7 @@ function AnimatedExperienceCounter() {
         </span>
       </div>
       <p className="text-sm sm:text-base text-emerald-100/90 mt-3 leading-relaxed">
-        Over 25 years of experience serving individuals and families with healthcare essentials
+        Over 33 years of experience serving individuals and families with healthcare essentials
         and dependable customer care.
       </p>
     </div>

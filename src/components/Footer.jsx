@@ -28,7 +28,7 @@ export function Footer() {
             <div className="lg:col-span-4 space-y-4">
               <BrandLogo variant="full" theme="dark" />
               <p className="text-sm text-emerald-100/85 leading-relaxed max-w-sm">
-                Serving the Ongole community for over 25 years with everyday medicines, medical
+                Serving the Ongole community for over 33 years with everyday medicines, medical
                 equipment, skincare, baby care essentials, and first aid products.
               </p>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 text-emerald-200 text-xs font-semibold">

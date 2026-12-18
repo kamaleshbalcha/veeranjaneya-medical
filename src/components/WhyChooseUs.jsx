@@ -12,9 +12,9 @@ import {
 const REASONS = [
   {
     icon: Award,
-    title: 'Over 25 Years of Experience',
+    title: 'Over 33 Years of Experience',
     description:
-      'More than 25 years of steady community presence and practical familiarity with everyday family healthcare needs.',
+      'More than 33 years of steady community presence and practical familiarity with everyday family healthcare needs.',
   },
   {
     icon: MapPin,

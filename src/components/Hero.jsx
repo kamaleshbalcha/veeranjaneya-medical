@@ -41,12 +41,12 @@ export function Hero() {
                 <span className="text-primary">Our Commitment.</span>
               </h1>
               <p className="font-heading text-lg sm:text-xl font-semibold text-primary-dark">
-                Trusted Healthcare, Backed by 25+ Years of Experience.
+                Trusted Healthcare, Backed by 33+ Years of Experience.
               </p>
             </div>
 
             <p className="text-base sm:text-lg text-ink-secondary leading-relaxed max-w-xl">
-              Veeranjaneya Medical &amp; Fancy has been serving the Ongole community for over 25
+              Veeranjaneya Medical &amp; Fancy has been serving the Ongole community for over 33
               years, providing access to medicines, healthcare essentials, personal care products
               and medical supplies with care and dedication.
             </p>

@@ -7,8 +7,8 @@ export const BUSINESS_INFO = {
   shortName: 'Veeranjaneya Medical',
   ownerName: 'G.V. Rajani',
   ownerDesignation: 'Owner – Veeranjaneya Medical & Fancy',
-  experienceYears: 25,
-  experienceBadge: '25+ Years of Experience',
+  experienceYears: 33,
+  experienceBadge: '33+ Years of Experience',
   businessType: 'Medical and Fancy Store',
   address: {
     plusCode: 'G26V+M2W',
@@ -60,7 +60,7 @@ export const BUSINESS_INFO = {
     siteUrl: '',
     title: 'Veeranjaneya Medical & Fancy | Medical Shop in Ongole',
     description:
-      'Veeranjaneya Medical & Fancy is an established medical shop in Ongole with over 25 years of experience. Explore medicines, medical equipment, skincare, baby care and first aid products. Visit our store on Kurnool Road.',
+      'Veeranjaneya Medical & Fancy is an established medical shop in Ongole with over 33 years of experience. Explore medicines, medical equipment, skincare, baby care and first aid products. Visit our store on Kurnool Road.',
   },
   whatsappMessages: {
     default:

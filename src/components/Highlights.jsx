@@ -5,8 +5,8 @@ import { Award, PackageCheck, HeartHandshake, Clock } from 'lucide-react';
 const HIGHLIGHTS = [
   {
     icon: Award,
-    title: '25+ Years of Experience',
-    description: 'Over 25 years of dedicated service to the community.',
+    title: '33+ Years of Experience',
+    description: 'Over 33 years of dedicated service to the community.',
   },
   {
     icon: PackageCheck,

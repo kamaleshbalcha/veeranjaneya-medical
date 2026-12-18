@@ -12,7 +12,7 @@ const OWNER_VALUES = [
   {
     icon: ShieldCheck,
     title: 'Dependable Service',
-    text: 'Over 25 years of consistent, trustworthy neighbourhood presence on Kurnool Road, Ongole.',
+    text: 'Over 33 years of consistent, trustworthy neighbourhood presence on Kurnool Road, Ongole.',
   },
   {
     icon: Clock,
@@ -64,7 +64,7 @@ export function Owner() {
                   />
                   <div className="px-4 py-3 bg-surface-off border-t border-borderc flex items-center justify-between text-xs">
                     <span className="font-semibold text-ink">{BUSINESS_INFO.name}</span>
-                    <span className="text-primary font-semibold">25+ Years of Care</span>
+                    <span className="text-primary font-semibold">33+ Years of Care</span>
                   </div>
                 </div>
               </div>
@@ -74,7 +74,7 @@ export function Owner() {
                 <div className="space-y-2 border-l-4 border-primary pl-4">
                   <div className="inline-flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider">
                     <UserCheck className="w-4 h-4" aria-hidden="true" />
-                    <span>25+ Years in Business</span>
+                    <span>33+ Years in Business</span>
                   </div>
                   <h3 className="font-heading text-2xl sm:text-3xl font-bold text-ink">
                     {BUSINESS_INFO.ownerName}
@@ -87,7 +87,7 @@ export function Owner() {
                 <p className="text-ink-secondary text-base leading-relaxed">
                   Under the leadership of {BUSINESS_INFO.ownerName}, {BUSINESS_INFO.name} continues
                   its commitment to serving the healthcare needs of the Ongole community. With over
-                  25 years of business experience, the store focuses on customer satisfaction,
+                  33 years of business experience, the store focuses on customer satisfaction,
                   dependable service and accessibility to healthcare essentials.
                 </p>
 

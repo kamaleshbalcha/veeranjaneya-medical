@@ -29,7 +29,7 @@ const ABOUT_SHOWCASE_PICS = [
 /**
  * Section 4: About Our Medical Shop
  * Clean two-column layout with a 2x2 healthcare product showcase grid,
- * 25+ years badge, exact shop description, and Mission & Commitment cards.
+ * 33+ years badge, exact shop description, and Mission & Commitment cards.
  */
 export function About() {
   return (
@@ -67,13 +67,13 @@ export function About() {
               ))}
             </div>
 
-            {/* 25+ Years Floating Experience Badge */}
+            {/* 33+ Years Floating Experience Badge */}
             <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-right-4 bg-primary-dark text-white rounded-2xl px-5 py-4 shadow-elevated border border-white/10 inline-flex items-center gap-3">
               <div className="w-11 h-11 rounded-xl bg-primary-emerald/20 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-6 h-6 text-primary-emerald" aria-hidden="true" />
               </div>
               <div>
-                <p className="font-heading text-xl font-extrabold leading-none">25+ Years</p>
+                <p className="font-heading text-xl font-extrabold leading-none">33+ Years</p>
                 <p className="text-xs text-emerald-100 mt-1">Community Experience</p>
               </div>
             </div>
@@ -92,7 +92,7 @@ export function About() {
                 About Our Medical Shop
               </span>
               <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-ink tracking-tight leading-tight">
-                More Than 25 Years of Care and Commitment
+                More Than 33 Years of Care and Commitment
               </h2>
             </div>
 
@@ -103,7 +103,7 @@ export function About() {
                 Inn, Ongole, Andhra Pradesh.
               </p>
               <p>
-                With more than 25 years of experience, our shop is dedicated to serving the
+                With more than 33 years of experience, our shop is dedicated to serving the
                 everyday healthcare needs of individuals and families.
               </p>
               <p>
