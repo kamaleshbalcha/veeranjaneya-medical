@@ -1,0 +1,5 @@
+# Update the Sitemap URL after connecting your custom domain.
+User-agent: *
+Allow: /
+
+# Example: Sitemap: https://your-domain.com/sitemap.xml

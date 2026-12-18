@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Veeranjaneya Medical &amp; Fancy Icon">
+  <!-- Double-leaf healthcare shield matching official brand logo -->
+  <path d="M12 15 C21 15 28 9 31 4 C33 17 31 39 24 58 C12 48 8 33 12 15 Z" fill="#066839" />
+  <path d="M26 57 C33 41 37 25 32 16 C40 16 48 12 52 7 C56 26 51 45 26 57 Z" fill="#10B981" />
+  <rect x="25.5" y="19" width="9" height="22" rx="2.5" fill="#FFFFFF" />
+  <rect x="19" y="25.5" width="22" height="9" rx="2.5" fill="#FFFFFF" />
+</svg>

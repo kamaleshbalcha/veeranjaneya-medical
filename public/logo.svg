@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" width="360" height="72" role="img" aria-label="Veeranjaneya Medical &amp; Fancy Logo">
+  <defs>
+    <linearGradient id="vmf-shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803D" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+    <linearGradient id="vmf-leaf-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+  <!-- Protective shield emblem -->
+  <g transform="translate(8, 8)">
+    <path d="M28 2 L50 10 V27 C50 40.5 40.5 50.5 28 55 C15.5 50.5 6 40.5 6 27 V10 Z" fill="url(#vmf-shield-grad)" />
+    <path d="M28 5.5 L46.5 12.3 V27 C46.5 38.4 38.4 47.1 28 51.2 C17.6 47.1 9.5 38.4 9.5 27 V12.3 Z" fill="none" stroke="#DCFCE7" stroke-opacity="0.3" stroke-width="1.2" />
+    <!-- Healthcare cross with soft rounded arms (green-and-white palette, not Red Cross) -->
+    <rect x="24.5" y="15.5" width="7" height="23" rx="2.5" fill="#FFFFFF" />
+    <rect x="16.5" y="23.5" width="23" height="7" rx="2.5" fill="#FFFFFF" />
+    <!-- Subtle protective leaf accent -->
+    <path d="M34 39 C34 32 41 27 47 28 C46.5 34.5 41.5 39.5 34 39 Z" fill="url(#vmf-leaf-grad)" />
+    <path d="M34.5 38.5 C38 35.5 41.5 32.5 44.5 30" stroke="#064E3B" stroke-width="1.1" stroke-linecap="round" fill="none" opacity="0.55" />
+  </g>
+  <!-- Typography -->
+  <text x="74" y="33" font-family="'Plus Jakarta Sans', 'Poppins', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" letter-spacing="-0.02em">
+    Veeranjaneya
+  </text>
+  <text x="74" y="53" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#15803D" letter-spacing="0.06em">
+    MEDICAL &amp; FANCY
+  </text>
+</svg>
